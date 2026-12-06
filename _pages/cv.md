@@ -12,11 +12,7 @@ redirect_from:
 # Education
 ---
 * **B-TECH in Electronics and Communications, 2022-2026** (expected)<br>
-    CGPA : 8.47/10
-* **Higher Secondary Education in Eff Emm School, 2021**<br>
-     Percentage : 91.6%
-* **High School Education in ST. Lukes Convent School**<br>
-     Percentage : 95.6%
+    CGPA : 8.51/10
 
 # Work experience
 ---
